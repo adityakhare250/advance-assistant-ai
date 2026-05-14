@@ -1,0 +1,114 @@
+body {
+
+    margin: 0;
+    background: #050816;
+    color: white;
+    font-family: Arial;
+}
+
+.container {
+
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+
+    width: 220px;
+    background: #0d1117;
+    padding: 20px;
+}
+
+.sidebar h1 {
+
+    color: cyan;
+    text-align: center;
+}
+
+.sidebar button {
+
+    width: 100%;
+    margin-top: 15px;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #111827;
+    color: white;
+    cursor: pointer;
+}
+
+.sidebar button:hover {
+
+    background: cyan;
+    color: black;
+}
+
+.main {
+
+    flex: 1;
+    padding: 20px;
+}
+
+.topbar {
+
+    margin-bottom: 20px;
+}
+
+.online {
+
+    color: lime;
+    font-size: 20px;
+}
+
+.circle {
+
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 5px solid cyan;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 40px cyan;
+}
+
+.circle h1 {
+
+    color: cyan;
+}
+
+#chatbox {
+
+    margin-top: 30px;
+    height: 300px;
+    overflow-y: auto;
+    background: #111827;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.input-area {
+
+    display: flex;
+    margin-top: 20px;
+}
+
+.input-area input {
+
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.input-area button {
+
+    margin-left: 10px;
+    padding: 15px 25px;
+    background: cyan;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
